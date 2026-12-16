@@ -59,4 +59,4 @@ Fix - Designed and enforced one shared output envelope (`summary`, `data_reviewe
 
 ## Current status
 
-**Insights** (the specialist board — all six agents + consolidator) is built and functional, running on 15–20 days of self-logged personal data. **Signals** (the hypothesis engine) — which correlates flare occurrences against the full data picture to surface personalized, non-obvious triggers (e.g., an environmental factor like humidity rather than diet) — is in active development, targeted for completion imminently.
+**Insights** (the specialist board — all six agents + consolidator) is built and functional, running on 15–20 days of self-logged personal data. **Signals** (the hypothesis engine) —  was in active development, work paused in July 2026. Flarewise was never released and has no actual users currently.
